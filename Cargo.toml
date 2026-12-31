@@ -1,0 +1,19 @@
+[package]
+name = "text-splitters-exact"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+# Own code MIT OR Apache-2.0; reproduced upstream separator tables are
+# MIT-only (LangChain, Inc.), hence the trailing AND MIT. See NOTICE.
+license = "(MIT OR Apache-2.0) AND MIT"
+description = "LangChain-style Character/RecursiveCharacter text splitter semantics in Rust (independent, not affiliated with LangChain)"
+keywords = ["text-splitter", "chunking", "rag", "nlp", "recursive"]
+repository = "https://github.com/Ru0k3/text-splitters-exact"
+homepage = "https://github.com/Ru0k3/text-splitters-exact"
+documentation = "https://docs.rs/text-splitters-exact"
+readme = "README.md"
+categories = ["text-processing"]
+include = ["src/**/*.rs", "tests/**/*.rs", "Cargo.toml", "README.md", "LICENSE-MIT", "LICENSE-APACHE", "NOTICE"]
+
+[dependencies]
+regex = "1"
